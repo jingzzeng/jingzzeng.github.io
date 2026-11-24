@@ -30,6 +30,12 @@ This course covers linear models, generalized linear models, quantile regression
 [Open the slides (PDF)](course-materials/asta6002/ASTA6002-03-regularized-glm.pdf){.btn .btn-outline-primary .slides-download target="_blank" rel="noopener"}
 :::
 
+### Lecture 4: Principal Component Analysis, Sparse PCA, and Principal Component Regression
+
+::: lecture-downloads
+[Open the slides (PDF)](course-materials/asta6002/ASTA6002-04-pca-and-pcr.pdf){.btn .btn-outline-primary .slides-download target="_blank" rel="noopener"}
+:::
+
 ## Course schedule
 
 <div class="schedule-table" role="region" aria-label="ASTA6002 course schedule" tabindex="0">
