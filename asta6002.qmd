@@ -50,6 +50,7 @@ This course covers linear models, generalized linear models, quantile regression
 <tr><td>4</td><td>Nov 25</td><td><ul><li>Principal component regression</li><li>SIR and SAVE</li><li>Sufficient dimension reduction</li></ul></td><td>4</td></tr>
 <tr><td>5</td><td>Dec 2</td><td><ul><li>Multivariate regression</li><li>Reduced-rank regression</li><li>Sparse and low-rank models</li></ul></td><td>5</td></tr>
 <tr><td>6</td><td>Dec 9</td><td><ul><li>Tensor regression</li><li>CP and Tucker decompositions</li><li>Optimization and regularization</li></ul></td><td>6</td></tr>
+<tr><td>7</td><td>Dec 16</td><td>课堂展示 / Presentation</td><td><a href="course-materials/asta6002/Project_Description.pdf" target="_blank" rel="noopener">Project description (PDF)</a></td></tr>
 </tbody>
 </table>
 </div>
