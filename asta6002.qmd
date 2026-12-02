@@ -45,10 +45,10 @@ This course covers linear models, generalized linear models, quantile regression
 </thead>
 <tbody>
 <tr><td>1</td><td>Nov 4</td><td><ul><li>Ridge and Lasso</li><li>Best subset selection</li><li>Optimization and cross-validation</li></ul></td><td>1</td></tr>
-<tr><td>2</td><td>Nov 11</td><td><ul><li>Variable selection and non-convex penalties</li><li>Elastic Net and adaptive Lasso</li><li>Structured penalties</li></ul></td><td>2</td></tr>
-<tr><td>3</td><td>Nov 18</td><td><ul><li>Penalized likelihood</li><li>IRLS and coordinate descent</li><li>Regularized GLMs</li></ul></td><td>3</td></tr>
-<tr><td>4</td><td>Nov 25</td><td><ul><li>Principal component regression</li><li>SIR and SAVE</li><li>Sufficient dimension reduction</li></ul></td><td>4</td></tr>
-<tr><td>5</td><td>Dec 2</td><td><ul><li>Multivariate regression</li><li>Reduced-rank regression</li><li>Sparse and low-rank models</li></ul></td><td>5</td></tr>
+<tr><td>2</td><td>Nov 11</td><td><ul><li>Elastic Net for correlated predictors</li><li>Adaptive Lasso and weighted penalties</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-02-variable-selection.pdf" target="_blank" rel="noopener">Slides 2 (PDF)</a></td></tr>
+<tr><td>3</td><td>Nov 18</td><td><ul><li>Group Lasso and Fused Lasso</li><li>Non-convex penalties: SCAD and MCP</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-02-variable-selection.pdf" target="_blank" rel="noopener">Slides 2 (PDF)</a></td></tr>
+<tr><td>4</td><td>Nov 25</td><td><ul><li>Regularized GLMs in R</li><li>Iteratively reweighted least squares (IRLS)</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-03-regularized-glm.pdf" target="_blank" rel="noopener">Slides 3 (PDF)</a></td></tr>
+<tr><td>5</td><td>Dec 2</td><td><ul><li>Principal component regression</li><li>SIR and SAVE</li><li>Sufficient dimension reduction</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-04-pca-and-pcr.pdf" target="_blank" rel="noopener">Slides 4 (PDF)</a></td></tr>
 <tr><td>6</td><td>Dec 9</td><td><ul><li>Tensor regression</li><li>CP and Tucker decompositions</li><li>Optimization and regularization</li></ul></td><td>6</td></tr>
 <tr><td>7</td><td>Dec 16</td><td>课堂展示 / Presentation</td><td><a href="course-materials/asta6002/Project_Description.pdf" target="_blank" rel="noopener">Project description (PDF)</a></td></tr>
 </tbody>
