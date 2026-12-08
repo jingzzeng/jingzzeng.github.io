@@ -32,6 +32,10 @@ This course covers linear models, generalized linear models, quantile regression
 
 ### Lecture 4: Dimension Reduction
 
+:::
+
+### Lecture 5: Tensor Regression
+
 ::: lecture-downloads
 [Open the slides (PDF)](course-materials/asta6002/ASTA6002-04-pca-and-pcr.pdf){.btn .btn-outline-primary .slides-download target="_blank" rel="noopener"}
 :::
@@ -49,7 +53,7 @@ This course covers linear models, generalized linear models, quantile regression
 <tr><td>3</td><td>Nov 18</td><td><ul><li>Group Lasso and Fused Lasso</li><li>Non-convex penalties: SCAD and MCP</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-02-variable-selection.pdf" target="_blank" rel="noopener">Slides 2 (PDF)</a></td></tr>
 <tr><td>4</td><td>Nov 25</td><td><ul><li>Regularized GLMs in R</li><li>Iteratively reweighted least squares (IRLS)</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-03-regularized-glm.pdf" target="_blank" rel="noopener">Slides 3 (PDF)</a></td></tr>
 <tr><td>5</td><td>Dec 2</td><td><ul><li>Principal component regression</li><li>SIR and SAVE</li><li>Sufficient dimension reduction</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-04-pca-and-pcr.pdf" target="_blank" rel="noopener">Slides 4 (PDF)</a></td></tr>
-<tr><td>6</td><td>Dec 9</td><td><ul><li>Tensor regression</li><li>CP and Tucker decompositions</li><li>Optimization and regularization</li></ul></td><td>6</td></tr>
+<tr><td>6</td><td>Dec 9</td><td><ul><li>Tensor regression</li><li>CP and Tucker decompositions</li><li>Optimization and regularization</li></ul></td><td><a href="course-materials/asta6002/ASTA6002-05-tensor-regression.pdf" target="_blank" rel="noopener">Slides 5 (PDF)</a></td></tr>
 <tr><td>7</td><td>Dec 16</td><td>课堂展示 / Presentation</td><td><a href="course-materials/asta6002/Project_Description.pdf" target="_blank" rel="noopener">Project description (PDF)</a></td></tr>
 </tbody>
 </table>
