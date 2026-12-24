@@ -16,6 +16,10 @@ This course introduces probability theory and mathematical statistics, covering 
 
 [Open the syllabus (PDF)](course-materials/stat2002/STAT2002-syllabus.pdf){.btn .btn-outline-primary target="_blank" rel="noopener"}
 
+### Review outline {#review-outline}
+
+[《概率论与数理统计》复习提纲（PDF）](course-materials/stat2002/STAT2002-review-outline.pdf){.btn .btn-outline-primary target="_blank" rel="noopener"}
+
 ### Lecture 1: Events and Their Probabilities (1)
 
 ::: lecture-downloads
